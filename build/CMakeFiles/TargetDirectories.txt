@@ -1,0 +1,3 @@
+/home/moody/Merkle/build/CMakeFiles/tree_comparison.dir
+/home/moody/Merkle/build/CMakeFiles/edit_cache.dir
+/home/moody/Merkle/build/CMakeFiles/rebuild_cache.dir

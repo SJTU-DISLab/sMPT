@@ -1,0 +1,42 @@
+[
+{
+  "directory": "/home/moody/Merkle/build",
+  "command": "/usr/bin/c++  -I/home/moody/Merkle/include -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/tree_comparison.dir/src/main.cpp.o -c /home/moody/Merkle/src/main.cpp",
+  "file": "/home/moody/Merkle/src/main.cpp"
+},
+{
+  "directory": "/home/moody/Merkle/build",
+  "command": "/usr/bin/c++  -I/home/moody/Merkle/include -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/tree_comparison.dir/src/do_object.cpp.o -c /home/moody/Merkle/src/do_object.cpp",
+  "file": "/home/moody/Merkle/src/do_object.cpp"
+},
+{
+  "directory": "/home/moody/Merkle/build",
+  "command": "/usr/bin/c++  -I/home/moody/Merkle/include -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/tree_comparison.dir/src/rlp_encoder.cpp.o -c /home/moody/Merkle/src/rlp_encoder.cpp",
+  "file": "/home/moody/Merkle/src/rlp_encoder.cpp"
+},
+{
+  "directory": "/home/moody/Merkle/build",
+  "command": "/usr/bin/c++  -I/home/moody/Merkle/include -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/tree_comparison.dir/src/mpt_tree.cpp.o -c /home/moody/Merkle/src/mpt_tree.cpp",
+  "file": "/home/moody/Merkle/src/mpt_tree.cpp"
+},
+{
+  "directory": "/home/moody/Merkle/build",
+  "command": "/usr/bin/c++  -I/home/moody/Merkle/include -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/tree_comparison.dir/src/smpt_tree.cpp.o -c /home/moody/Merkle/src/smpt_tree.cpp",
+  "file": "/home/moody/Merkle/src/smpt_tree.cpp"
+},
+{
+  "directory": "/home/moody/Merkle/build",
+  "command": "/usr/bin/c++  -I/home/moody/Merkle/include -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/tree_comparison.dir/src/bsi_tree.cpp.o -c /home/moody/Merkle/src/bsi_tree.cpp",
+  "file": "/home/moody/Merkle/src/bsi_tree.cpp"
+},
+{
+  "directory": "/home/moody/Merkle/build",
+  "command": "/usr/bin/c++  -I/home/moody/Merkle/include -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/tree_comparison.dir/src/csv_parser.cpp.o -c /home/moody/Merkle/src/csv_parser.cpp",
+  "file": "/home/moody/Merkle/src/csv_parser.cpp"
+},
+{
+  "directory": "/home/moody/Merkle/build",
+  "command": "/usr/bin/c++  -I/home/moody/Merkle/include -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/tree_comparison.dir/src/utils.cpp.o -c /home/moody/Merkle/src/utils.cpp",
+  "file": "/home/moody/Merkle/src/utils.cpp"
+}
+]
